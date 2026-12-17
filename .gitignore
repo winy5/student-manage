@@ -1,0 +1,43 @@
+# ============ Maven 构建产物 ============
+target/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+
+# ============ 依赖目录 ============
+.mvn/
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# ============ 编译与运行时产生的文件 ============
+*.log
+logs/
+*.p12
+*.key
+*.keystore
+*.jks
+
+# ============ 操作系统文件 ============
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# ============ 本地环境/敏感配置（生产环境请勿提交） ============
+# application-local.yml 等本地配置（如需保留模板可反注释下一行）
+#!src/main/resources/application-local.yml.example
+
+# ============ 测试覆盖产物 ============
+htmlReport/
+coverage/
+.surefire-*
